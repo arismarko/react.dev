@@ -36,6 +36,19 @@ May 21 & 25, 2027. In-person in Amsterdam, Netherlands + online (hybrid event)
 [Website](https://reactsummit.com/) - [Twitter](https://x.com/reactsummit) - [LinkedIn](https://www.linkedin.com/showcase/reactsummit)
 
 
+
+### CityAI by CityJS London 2027 {/*cityai-london-2027*/}
+April 21-23,  2027. In-person in London
+
+[Website](https://london.cityjsconf.org/) - [Twitter](https://x.com/cityjsconf) - [Bluesky](https://bsky.app/profile/cityjsconf.bsky.social)
+
+
+### CityAI by CityJS Athens 2027 {/*cityai-athens-2027*/}
+October 20-22,  2027. In-person in Athens
+
+[Website](https://athens.cityjsconf.org/) - [Twitter](https://x.com/cityjsconf) - [Bluesky](https://bsky.app/profile/cityjsconf.bsky.social)
+
+
 ## Past Conferences {/*past-conferences*/}
 
 ### React India 2026 {/*react-india-2026*/}
